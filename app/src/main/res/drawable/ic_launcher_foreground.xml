@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Cattle Head & Horn Silhouette centered inside 108x108 safe zone -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,25 C46,25 36,29 28,34 C25,36 26,40 29,39 C34,37 40,36 46,36 L46,45 C41,45 34,48 34,53 C34,59 42,62 42,70 C42,77 48,83 54,83 C60,83 66,77 66,70 C66,62 74,59 74,53 C74,48 67,45 62,45 L62,36 C68,36 74,37 79,39 C82,40 83,36 80,34 C72,29 62,25 54,25 Z" />
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M48,55 C48,53 50,51 54,51 C58,51 60,53 60,55 L60,65 C60,69 48,69 48,65 Z" />
+</vector>
